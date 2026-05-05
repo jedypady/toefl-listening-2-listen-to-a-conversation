@@ -1,0 +1,6 @@
+{
+  "name": "Remix: TOEFL Listening: Listen to a Conversation Task",
+  "description": "An application to test listening comprehension. It uses AI to generate a conversation between two speakers, along with audio and follow-up questions to assess understanding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
